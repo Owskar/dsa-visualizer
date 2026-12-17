@@ -2,6 +2,14 @@
 
 **Learn Data Structures & Algorithms by watching them run.**
 
+[![Live demo](https://img.shields.io/badge/demo-owskar.github.io%2Fdsa--visualizer-0e75b6)](https://owskar.github.io/dsa-visualizer/)
+[![CI](https://github.com/Owskar/dsa-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Owskar/dsa-visualizer/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+
+**Try it:** [owskar.github.io/dsa-visualizer](https://owskar.github.io/dsa-visualizer/)
+
 This is a free, self-contained learning tool built around a simple idea:
 reading about an algorithm only gets you so far — actually *watching* it
 run, one step at a time, next to the real code that produces it, is what
@@ -18,9 +26,9 @@ you.
 
 ## Getting started (for learners)
 
-**Option 1 — just open it.** If a live version of this project is deployed
-(check the repository's "About" section on GitHub for a link), you can use
-it directly in your browser — no install needed.
+**Option 1 — just open it.** The live version at
+[owskar.github.io/dsa-visualizer](https://owskar.github.io/dsa-visualizer/) runs in
+your browser — no install needed.
 
 **Option 2 — run it on your own computer.** You'll need
 [Node.js](https://nodejs.org) (18 or newer) installed. Then, from this
